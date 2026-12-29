@@ -15,5 +15,14 @@
         {
             return $"Full Name: {FName} {SName}";
         }
+
+        public void Swap(ref TKey key1, ref TKey key2)
+        {
+            TKey temp = key1;
+            key1 = key2;
+            key2 = temp;
+        }
+
+
     }
 }
