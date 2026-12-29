@@ -22,6 +22,18 @@
             key1 = key2;
             key2 = temp;
         }
+        public static TKey FindMax<TKey>(TKey[] items) where TKey : IComparable<TKey>
+        {
+            TKey max = items[0];
+            foreach (TKey item in items)
+            {
+                if (item.CompareTo(max) > 0)
+                {
+                    max = item;
+                }
+            }
+            return max;
+        }
 
 
     }
