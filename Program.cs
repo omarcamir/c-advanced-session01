@@ -12,6 +12,14 @@
             //===================================================================================
 
 
+            // Q3:What are multiple type parameters? Write Pair<TKey,TValue >.
+
+            //Answer:
+            //Multiple Type Parameters are used in the generic class which can have more than one parameter 
+            //
+            //===================================================================================
+
+
         }
     }
 }
