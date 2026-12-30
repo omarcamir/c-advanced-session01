@@ -113,11 +113,12 @@
             // Each different type argument has its own static members
             //===================================================================================
 
-            // 
+            // Q19: How can you inherit from a generic class?
 
             //Answer
-            //
-            //
+            // A class can inherit from a generic class by using a generic type parameter or a specific type
+            // class StudentRepository<T> : Repository<T> {}
+            // class StudentRepository : Repository<Student> {}
             //===================================================================================
 
             // 
