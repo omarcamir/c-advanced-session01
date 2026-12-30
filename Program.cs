@@ -40,11 +40,11 @@
             // example in Constraints/MaxValue
             //===================================================================================
 
-            // 
+            // Q8: What is the 'class' constraint? Write an example.
 
             //Answer
-            //
-            //
+            // class constraint only allows Type (T) to be class 
+            //example in Constraints/Teacher
             //===================================================================================
 
             // 
