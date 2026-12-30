@@ -54,11 +54,11 @@
             //example in Constraints/Student
             //===================================================================================
 
-            // 
+            // // Q10: What is the interface constraint? Write an example.
 
             //Answer
-            //
-            //
+            //Interface constraint allows only Type T which implements a specific interface.
+            //example in Constraints/SchoolRepository
             //===================================================================================
 
             // 
