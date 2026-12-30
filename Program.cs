@@ -78,10 +78,10 @@
             // example in Constraints/Multiple
             //===================================================================================
 
-            // 
+            // Q13: What does the 'default' keyword do in generics?
 
             //Answer
-            //
+            // the default keyword returns default type based on the actual used type
             //
             //===================================================================================
 
