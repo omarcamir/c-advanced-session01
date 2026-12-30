@@ -33,11 +33,11 @@
             //
             //===================================================================================
 
-            // 
+            // Q7: What is the 'struct' constraint? Write an example.
 
             //Answer
-            //
-            //
+            // struct constraint only allows Type (T) to be struct 
+            // example in Constraints/MaxValue
             //===================================================================================
 
             // 
