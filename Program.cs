@@ -47,11 +47,11 @@
             //example in Constraints/Teacher
             //===================================================================================
 
-            // 
+            // Q9: What is the 'new()' constraint? Write an example.
 
             //Answer
-            //
-            //
+            // new() Constraint only allows Type (T) which has a parameterless constructor
+            //example in Constraints/Student
             //===================================================================================
 
             // 
