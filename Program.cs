@@ -85,17 +85,17 @@
             //
             //===================================================================================
 
-            // 
+            // Q15: What is covariance? Explain the 'out' keyword.
 
             //Answer
-            //
+            // Covariance allows child type to be used instead of Parent type using out (which means output to get data)
             //
             //===================================================================================
 
-            // 
+            // Q16: What is contravariance? Explain the 'in' keyword.
 
             //Answer
-            //
+            // Contravariance allows Parent type to be used instead of child type using in (which means input to add data)
             //
             //===================================================================================
 
