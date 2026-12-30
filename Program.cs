@@ -99,11 +99,11 @@
             //
             //===================================================================================
 
-            // 
+            // Q17: What is the difference between covariance and contravariance ?
 
             //Answer
-            //
-            //
+            // Covariance (out): Child to parent
+            // Contravariance (in): Parent to Child
             //===================================================================================
 
             // 
