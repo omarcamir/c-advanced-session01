@@ -26,10 +26,10 @@
             //
             //===================================================================================
 
-            // 
+            // Q6: What is a generic interface? Write IRepository<T>.
 
             //Answer
-            //
+            // a reusable interface its types must be specified by the class which implement it 
             //
             //===================================================================================
 
