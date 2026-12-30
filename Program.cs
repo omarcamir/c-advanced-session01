@@ -106,11 +106,11 @@
             // Contravariance (in): Parent to Child
             //===================================================================================
 
-            // 
+            // Q18: How do static members work in generic types?
 
             //Answer
-            //
-            //
+            // Static members are shared between all instances of the same generic type.
+            // Each different type argument has its own static members
             //===================================================================================
 
             // 
