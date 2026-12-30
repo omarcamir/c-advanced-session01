@@ -68,11 +68,14 @@
             // example in Constraints/SeniorTeacher
             //===================================================================================
 
-            // 
+            // Q12: How do you apply multiple constraints? Write an example.
 
             //Answer
-            //
-            //
+            // by this arrangement: 
+            // 1- Primary Constraint
+            // 2- Secondary Constraint
+            // 3- parameterless constraint
+            // example in Constraints/Multiple
             //===================================================================================
 
             // 
